@@ -6,6 +6,7 @@
 def processar_vetor():
     vetor = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 
+<<<<<<< HEAD
     # (a) Elementos localizados nos índices pares (índices 0, 2, 4, 6, 8)
     indices_pares = vetor[0:10:2]
     
@@ -20,5 +21,17 @@ def processar_vetor():
     print(f"Apenas os índices pares: {indices_pares}")
     print(f"Apenas os números ímpares (por valor): {impares}")
     print(f"Lista invertida: {invertida}")
+=======
+    indices_pares = vetor[0:10:2]
+    
+    impares = vetor[0:10:2]
+    
+    invertida = vetor[::-1]
+
+    print("Lista original:", vetor)
+    print("Apenas os índices pares:", indices_pares)
+    print("Apenas os números ímpares:", impares)
+    print("Lista invertida:", invertida)
+>>>>>>> 208fbd2f07ec95c82cbcb879a2f1f4a2a202bf42
 
 processar_vetor()
