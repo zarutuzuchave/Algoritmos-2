@@ -1,0 +1,2 @@
+Num_doc, Valor_doc, Data_Emissao, Data_Vencimento, Cod_Cli
+251257,50,22/10,22/12,3232

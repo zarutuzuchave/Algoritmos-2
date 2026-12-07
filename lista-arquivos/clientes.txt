@@ -1,0 +1,3 @@
+Cod_Cli,Nome,Endereco,Fone
+233223,rork,oker,2323
+3232,ana,rua3,57676767

@@ -61,7 +61,7 @@ def main():
 
                 for linha in linhas[1:]:
                     dados = linha.strip().split(";")
-                    if busca == "" or dados[0] == busca:
+                    if busca == "" or dados[0]== busca:
                         print(f"{dados[0]} - {dados[1]} - R$ {dados[2]}")
                         encontrado = True
 

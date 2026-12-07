@@ -12,8 +12,7 @@
 
 import os
 
-PASTA = os.path.dirname(os.path.abspath(__file__))
-ARQUIVO_ALUNOS = os.path.join(PASTA, "alunos.txt")
+ARQUIVO_ALUNOS = "alunos.csv"
 
 while True:
     print("\n1. Criar")

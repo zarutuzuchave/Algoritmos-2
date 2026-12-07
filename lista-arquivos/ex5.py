@@ -1,8 +1,6 @@
 import os
 
-PASTA = os.path.dirname(os.path.abspath(__file__))
-ARQUIVO_CLIENTE = os.path.join(PASTA, "cliente.txt")
-
+ARQUIVO_CLIENTE = "clientes.txt"
 def alterar():
     if not os.path.exists(ARQUIVO_CLIENTE):
         print("Arquivo não encontrado.")
