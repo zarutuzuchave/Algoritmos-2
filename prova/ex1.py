@@ -21,6 +21,30 @@
 # durante a manipulação dos arquivos (como FileNotFoundError caso o arquivo
 # não seja encontrado ou ValueError caso alguma linha não contenha um número
 # inteiro válido), exibindo uma mensagem amigável no console.
+import os
+try:
+    with open("numeros.txt","r",encoding="utf-8") as aqr:
+        lista = []
+        for linha in aqr:
+            lista.append(int(linha))
+            
+    soma = sum(lista)
+    qtd  = len(lista)
+    media = soma / len(lista)
+    print(lista)
+    print(f"Tem {qtd} números")
+    print(f"A média dos números são {media:.2f}")
+
+    with open("resultados.txt","w",encoding="utf-8") as result:
+        result.write(f"Média: {media:.2f},Quantidade: {qtd}\n")
 
 
+except FileNotFoundError:
+    if not os.path.exists("numeros.txt") and ("resultados.txt"):
+        print("Arquivo não encontrado crie os arquivos but")
+except ValueError:
+    if not linha in aqr >= 1:
+        print("Digite um número válido")
 
+finally:
+    print("FIM")
